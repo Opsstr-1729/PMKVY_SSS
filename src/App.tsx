@@ -408,7 +408,7 @@ export default function App() {
               <h4 className="text-sm font-bold text-white">PMKVY 4.0 Kerala Directory</h4>
             </div>
             <p className="leading-relaxed">
-              Pradhan Mantri Kaushal Vikas Yojana is implemented in the state of Kerala under the monitoring of the State Skill Development Mission (SSDM) operated by KASE, an initiative under the Labour and Skills Department, Govt of Kerala.
+              Pradhan Mantri Kaushal Vikas Yojana is implemented in the state of Kerala by Kerala Academy for Skills Excellence, the State Skill Development Mission (SSDM) and State Skill Secretariat, under the Department of Skill Development, Govt of Kerala.
             </p>
             <div className="flex items-center gap-3">
               <span className="text-[11px] font-bold text-slate-300">Quick Links:</span>
