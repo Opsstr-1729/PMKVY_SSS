@@ -417,7 +417,7 @@ export default function App() {
                 <ExternalLink className="w-3 h-3" />
               </a>
               <span className="text-slate-700">|</span>
-              <a href="https://www.pmkvyofficial.org" target="_blank" rel="noopener noreferrer" className="hover:text-white flex items-center gap-1 hover:underline">
+              <a href="https://www.skillindiadigital.gov.in/pmkvy-landing" target="_blank" rel="noopener noreferrer" className="hover:text-white flex items-center gap-1 hover:underline">
                 PMKVY India
                 <ExternalLink className="w-3 h-3" />
               </a>
