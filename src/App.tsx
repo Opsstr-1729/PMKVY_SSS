@@ -436,7 +436,7 @@ export default function App() {
               </p>
               <p className="flex items-center gap-1.5 text-slate-300">
                 <Mail className="w-3.5 h-3.5 text-[#0e5774]" />
-                <span>info@kase.in</span>
+                <span>communications@kase.in</span>
               </p>
             </div>
           </div>
